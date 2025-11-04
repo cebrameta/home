@@ -1,2 +1,2 @@
-# home
+gh gh repo deploy-key add --repo cebrameta/home --key "ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABgQCzze9OoaPaI/0i75xKleDHRgnx+qOHZniO1PdEBVrD9cBDhoWbp08V1/Gk+YF3wCWxSTPOaPnbDnzr6yUUVz6/5M4BkySyW0NMpRkK1/uOt4WbuQzENaoSU9GspZJqLnKZ3DR3+5lPoCKtkHpynTjN3DBt5z7CIj9YHuLMRCqQhivmSKuakMflY8/Y9i/NG9RunAPvYHB2C/JGl/F9OuEdjOo1tAl/W8X1tmp/Wxm88RGxwo8kGZSLW+4bwgzI4kCzLVrYDVc/glrl8PiY53F5c3yxxoM9fQTSOunDzMTlijvCe4P26zjXP+pBjZNb3K1sw7DPyd/5nZtHlrUclGDVLCBIpBmgE1BVjoXrP+4Z8VfPupAessOevwGrZoBmzs2xBro2OZlMdTIFi2ABUmQ1DSy9gkAVTgczQu40Ah8dCRPNAzKti73oC2UMcRg8sbvY3YFzylzDv2XnAEP6go5U956r7ZpNWY7EeGdbXLtgZCSVtV7EN87Pgm5PxfHAfQE= u308446114@us-bos-web1852.main-hosting.eu" --title "server-us-bos-web1852" --allow-write# home
 pruebas
